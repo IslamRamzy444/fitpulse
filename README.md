@@ -29,7 +29,7 @@ A Flutter fitness tracking app built as part of the **SkillMe App Developer Inte
 
 | Home Screen | Workout List Screen |
 | :---: | :---: |
-| ![Home Screen](screenshots/home_screen.png) | ![Workout List Screen](screenshots/workout_list_screen.png) |
+| ![Home Screen](screenshots/screenshot1.png) | ![Workout List Screen](screenshots/screenshot2.png) |
 
 ## 🛠️ Tech Stack
 
