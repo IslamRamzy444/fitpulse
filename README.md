@@ -48,7 +48,7 @@ flutter run -d chrome
 
 # Or run on a connected device/emulator
 flutter run
-
+```
 ## Internship
 
 This project was built during the remote [Flutter internship](https://www.skill-me-intern.in/internships/flutter-app-development?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
