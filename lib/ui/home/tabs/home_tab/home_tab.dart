@@ -4,12 +4,20 @@ import 'package:fitpulse/ui/home/tabs/home_tab/widgets/summary_card.dart';
 import 'package:flutter/material.dart';
 
 class HomeTab extends StatelessWidget {
-  const HomeTab({super.key});
+  final int completedCount;
+  final int totalMinutes;
+
+  const HomeTab({
+    super.key,
+    required this.completedCount,
+    required this.totalMinutes,
+  });
 
   @override
   Widget build(BuildContext context) {
-    var width = MediaQuery.of(context).size.width;
-    var height = MediaQuery.of(context).size.height;
+    final width = MediaQuery.of(context).size.width;
+    final height = MediaQuery.of(context).size.height;
+
     return SingleChildScrollView(
       padding: EdgeInsets.symmetric(
         horizontal: width * 0.04,
@@ -28,7 +36,7 @@ class HomeTab extends StatelessWidget {
               Expanded(
                 child: SummaryCard(
                   title: UIConstants.thisWeekLabel,
-                  value: '5',
+                  value: completedCount.toString(),
                   unit: UIConstants.workoutsLabel,
                   icon: Icons.fitness_center_rounded,
                   color: AppColors.primary,
@@ -39,7 +47,7 @@ class HomeTab extends StatelessWidget {
               Expanded(
                 child: SummaryCard(
                   title: UIConstants.minutesLabel,
-                  value: '180',
+                  value: totalMinutes.toString(),
                   unit: UIConstants.minLabel,
                   icon: Icons.timer_rounded,
                   color: AppColors.warning,
